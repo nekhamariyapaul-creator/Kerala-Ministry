@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Ministry Portal</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Kerala Ministry Portal</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="ministers.html">Ministers</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Carousel -->
+
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+            <img src="https://gad.kerala.gov.in/sites/default/files/2022-02/2.jpg" class="d-block w-100 carousel-img" alt="Kerala">
+
+            <div class="carousel-caption">
+                <h1 class="hero-title">Kerala Political Leaders</h1>
+                <p class="hero-subtitle">Leadership • Governance • Public Service</p>
+
+                <a href="about.html" class="btn custom-btn">
+                    Explore More
+                </a>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+            <img src="kerala2.jpg" class="d-block w-100 carousel-img" alt="Kerala">
+
+            <div class="carousel-caption">
+                <h1 class="hero-title">Democracy & Development</h1>
+                <p class="hero-subtitle">Dedicated to Public Welfare</p>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+            <img src="kerala3.jpg" class="d-block w-100 carousel-img" alt="Assembly">
+
+            <div class="carousel-caption">
+                <h1 class="hero-title">Government & Leadership Portal</h1>
+                <p class="hero-subtitle">Service • Vision • Progress</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+        data-bs-target="#heroCarousel"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+</div>
+
+<!-- Intro Section -->
+
+<section class="container text-center mt-5">
+    <h2 class="heading-color">Government & Leadership Portal</h2>
+    <p>
+        Dedicated to leadership, public welfare and democratic values in Kerala.
+    </p>
+</section>
+
+
+
+<!-- Quote -->
+
+<section class="container-fluid text-center py-5 mt-5 quote-section">
+    <h3>"Leadership is service to society and commitment to democracy."</h3>
+</section>
+
+<!-- Featured Leaders -->
+
+<section class="container mt-5 mb-5">
+    <h2 class="text-center heading-color mb-4">Featured Leaders</h2>
+
+    <div class="row">
+
+        <!-- Leader 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://www.indiancurrents.org/files/issue/AJ%20Philip%20Photo(23).jpg" class="card-img-top" alt="VD Satheesan">
+
+                <div class="card-body text-center">
+                    <h5>V D Satheesan</h5>
+                    <p>Chief Minister of Kerala</p>
+                    <a href="vd-satheesan.html" class="btn custom-btn">View Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leader 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://media.telanganatoday.com/wp-content/uploads/2026/02/Ramesh-Chennithala.jpg" class="card-img-top" alt="Ramesh Chennithala">
+
+                <div class="card-body text-center">
+                    <h5>Ramesh Chennithala</h5>
+                    <p>Senior Congress Leader</p>
+                    <a href="ramesh-chennithala.html" class="btn custom-btn">View Profile</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Leader 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <img src="https://www.madhyamam.com/h-upload/2026/02/14/2794062-k-muraleedharan.webp" class="card-img-top" alt="K Muraleedharan">
+
+                <div class="card-body text-center">
+                    <h5>K Muraleedharan</h5>
+                    <p>Senior Political Leader</p>
+                    <a href="k-muraleedharan.html" class="btn custom-btn">View Profile</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+
+<footer>
+    <p class="mb-0">
+        © 2026 Kerala Political Leaders Website | All Rights Reserved
+    </p>
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
