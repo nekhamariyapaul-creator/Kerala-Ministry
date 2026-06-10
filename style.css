@@ -1,8 +1,8 @@
-/* Google Font */
+
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
 
-/* Body */
+
 
 body{
     font-family:'Poppins',sans-serif;
@@ -12,7 +12,7 @@ body{
     color:#333;
 }
 
-/* Navbar */
+
 
 .navbar{
     background:#0d3b2e !important;
@@ -37,7 +37,7 @@ body{
     color:#ffd166 !important;
 }
 
-/* Carousel */
+
 
 .carousel-img{
     height:550px;
@@ -45,14 +45,14 @@ body{
     filter:brightness(70%);
 }
 
-/* Section */
+
 
 section{
     padding-top:30px;
     padding-bottom:30px;
 }
 
-/* Headings */
+
 
 h2{
     font-weight:600;
@@ -63,14 +63,14 @@ h5{
     color:#151414;
 }
 
-/* Paragraph */
+
 
 p{
     line-height:1.8;
     font-size:16px;
 }
 
-/* Cards */
+
 
 .card{
     border:none;
@@ -86,20 +86,20 @@ p{
     box-shadow:0 10px 30px rgba(0,0,0,0.2);
 }
 
-/* Card Image */
+
 
 .card img{
     height:260px;
     object-fit:cover;
 }
 
-/* Profile Images */
+
 
 img{
     border-radius:15px;
 }
 
-/* Buttons */
+
 
 .btn-success{
     background:#0d3b2e;
@@ -115,7 +115,7 @@ img{
     transform:scale(1.05);
 }
 
-/* Contact Form */
+
 
 .form-control{
     border-radius:10px;
@@ -128,7 +128,7 @@ img{
     border-color:#0d3b2e;
 }
 
-/* Footer */
+
 
 footer{
     background:#0d3b2e !important;
@@ -140,13 +140,13 @@ footer{
     letter-spacing:0.5px;
 }
 
-/* Shadow Utility */
+
 
 .shadow{
     box-shadow:0 5px 20px rgba(0,0,0,0.15)!important;
 }
 
-/* Responsive */
+
 
 @media(max-width:768px){
 
@@ -159,7 +159,7 @@ footer{
     }
 
 }
-/* Carousel */
+
 
 .carousel-img{
     height:650px;
@@ -167,7 +167,7 @@ footer{
     filter:brightness(55%);
 }
 
-/* Carousel Text */
+
 
 .carousel-caption{
     bottom:30%;
